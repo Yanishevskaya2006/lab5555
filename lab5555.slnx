@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab5555/lab5555.vcxproj" Id="984ce1c7-974b-4097-9cb6-7eb02dc5e1bb" />
+  <Project Path="Money/Money.vcxproj" Id="432779c8-a3a2-4ce8-a4f6-1f493e8aee83">
+    <BuildDependency Project="lab5555/lab5555.vcxproj" />
+  </Project>
+</Solution>
